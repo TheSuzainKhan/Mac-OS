@@ -27,6 +27,14 @@
         transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
     }
 
+    .icon img {
+        width: 2rem;
+        height: 2rem;
+        display: block;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
     .github,
     .cli {
         background-color: black;

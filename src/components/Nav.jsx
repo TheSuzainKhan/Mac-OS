@@ -3,11 +3,15 @@ import "./nav.scss"
 import DateTime from './DateTime'
 
 const Nav = () => {
+    const assetBase = import.meta.env.BASE_URL.endsWith("/")
+        ? import.meta.env.BASE_URL
+        : `${import.meta.env.BASE_URL}/`
+
     return (
         <nav>
             <div className="left">
                 <div className="apple-icon">
-                    <img src="./navbar-icons/apple.svg" alt="" />
+                    <img src={`${assetBase}navbar-icons/apple.svg`} alt="" />
                 </div>
 
                 <div className="nav-item">
@@ -27,7 +31,7 @@ const Nav = () => {
             </div>
             <div className="right">
                 <div className="nav-icon">
-                    <img src="/navbar-icons/wifi.svg" alt="" />
+                    <img src={`${assetBase}navbar-icons/wifi.svg`} alt="" />
                 </div>
                 <div className="nav-item">
                     <DateTime />
