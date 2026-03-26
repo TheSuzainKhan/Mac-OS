@@ -42,7 +42,7 @@ Full Stack Developer @ Web Solutions (2020 - 2022)
         contact: {
             description: 'Get contact information',
             usage: 'contact',
-            fn: () => `Email: ankur@example.com
+            fn: () => `Email: suzain@example.com
 Phone: +1 (555) 123-4567
 Location: San Francisco, CA`
         },
@@ -62,9 +62,8 @@ Location: San Francisco, CA`
         social: {
             description: 'View social media links',
             usage: 'social',
-            fn: () => `Twitter: @ankurdev
-LinkedIn: /in/ankurprajapati
-Portfolio: ankurprajapati.dev`
+            fn: () => `Twitter: @thesuzainkhan
+LinkedIn: /in/suzainkhan`
         },
         echo: {
             description: 'Echo a passed string',
@@ -96,7 +95,7 @@ Happy exploring! 🚀
                 <Terminal
                     commands={commands}
                     welcomeMessage={welcomeMessage}
-                    promptLabel={'ankurprajapati:~$'}
+                    promptLabel={'suzainkhan:~$'}
                     promptLabelStyle={{ color: '#00ff00' }}
                 />
             </div>
